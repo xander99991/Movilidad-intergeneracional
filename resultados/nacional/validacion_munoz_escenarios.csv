@@ -1,0 +1,17 @@
+escenario,indicador,media,mín,máx
+A. IPUMS 1974-2010,asc,0.632,0.575,0.737
+A. IPUMS 1974-2010,desc,0.092,0.062,0.165
+A. IPUMS 1974-2010,asc_sec,0.275,0.192,0.351
+A. IPUMS 1974-2010,desc_sec,0.203,0.133,0.389
+"B. IPUMS 1974-2001 + INEC 2010 (peso 0,1)",asc,0.631,0.575,0.734
+"B. IPUMS 1974-2001 + INEC 2010 (peso 0,1)",desc,0.093,0.063,0.159
+"B. IPUMS 1974-2001 + INEC 2010 (peso 0,1)",asc_sec,0.277,0.197,0.352
+"B. IPUMS 1974-2001 + INEC 2010 (peso 0,1)",desc_sec,0.2,0.133,0.353
+Muñoz (2024),asc,0.622,0.561,0.718
+Muñoz (2024),desc,0.091,0.06,0.179
+Muñoz (2024),asc_sec,0.266,0.182,0.342
+Muñoz (2024),desc_sec,0.219,0.139,0.427
+"C. IPUMS 1974-2001 + INEC 2010 y 2022 (peso 0,1)",asc,0.654,0.599,0.749
+"C. IPUMS 1974-2001 + INEC 2010 y 2022 (peso 0,1)",desc,0.065,0.043,0.112
+"C. IPUMS 1974-2001 + INEC 2010 y 2022 (peso 0,1)",asc_sec,0.386,0.299,0.45
+"C. IPUMS 1974-2001 + INEC 2010 y 2022 (peso 0,1)",desc_sec,0.118,0.078,0.221

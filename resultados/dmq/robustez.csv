@@ -1,0 +1,25 @@
+año,indicador,alternativa,DMQ,Spearman con la principal
+2010,asc_sec,"Principal (20-22, promedio de padres)",0.635,1.0
+2010,asc_sec,21-23 años,0.656,0.98
+2010,asc_sec,19-25 años,0.631,0.982
+2010,asc_sec,Educación máxima de los padres,0.631,0.998
+2010,asc_sec,Solo residentes estables,0.642,0.996
+2010,asc_sec,Versión ajustada (margen),,0.985
+2010,asc_acc,"Principal (20-22, promedio de padres)",0.485,1.0
+2010,asc_acc,21-23 años,0.514,0.992
+2010,asc_acc,19-25 años,0.483,0.995
+2010,asc_acc,Educación máxima de los padres,0.477,0.999
+2010,asc_acc,Solo residentes estables,0.495,0.998
+2010,asc_acc,Versión ajustada (margen),,0.978
+2022,asc_sec,"Principal (20-22, promedio de padres)",0.893,1.0
+2022,asc_sec,21-23 años,0.908,0.86
+2022,asc_sec,19-25 años,0.888,0.868
+2022,asc_sec,Educación máxima de los padres,0.891,0.988
+2022,asc_sec,Solo residentes estables,0.895,0.983
+2022,asc_sec,Versión ajustada (margen),,0.964
+2022,asc_acc,"Principal (20-22, promedio de padres)",0.541,1.0
+2022,asc_acc,21-23 años,0.571,0.961
+2022,asc_acc,19-25 años,0.552,0.976
+2022,asc_acc,Educación máxima de los padres,0.536,0.998
+2022,asc_acc,Solo residentes estables,0.547,0.996
+2022,asc_acc,Versión ajustada (margen),,0.894

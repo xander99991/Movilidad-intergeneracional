@@ -1,0 +1,14 @@
+año,característica,asc_acc,asc_sec,brecha_acc,brecha_sec
+2010,adultos bachilleres,0.96,0.88,-0.82,-0.68
+2010,adultos con título superior,0.92,0.81,-0.7,-0.53
+2010,co-residencia 20-22,0.59,0.54,-0.56,-0.35
+2010,llegó en 5 años,0.12,0.04,-0.07,0.08
+2010,población indígena,-0.15,-0.11,0.54,0.27
+2010,rural,-0.64,-0.66,0.64,0.8
+2022,% imputados,-0.06,0.05,-0.08,-0.09
+2022,adultos bachilleres,0.89,0.27,-0.56,-0.11
+2022,adultos con título superior,0.86,0.28,-0.44,-0.09
+2022,co-residencia 20-22,0.54,0.13,-0.38,-0.02
+2022,llegó en 5 años,-0.15,0.16,0.17,-0.1
+2022,población indígena,-0.19,-0.09,0.32,0.01
+2022,rural,-0.52,-0.03,0.5,0.03

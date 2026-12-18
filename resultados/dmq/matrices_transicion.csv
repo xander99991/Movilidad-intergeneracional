@@ -1,0 +1,17 @@
+edades,año,origen,Sin bachillerato,"Bachiller, no accedió",Accedió a superior,n,% de jóvenes,Bachiller sin título,Título superior
+20-22,2010,Padres sin primaria,0.546,0.256,0.198,8946,12.044,,
+20-22,2010,Padres con primaria,0.307,0.284,0.41,27582,37.134,,
+20-22,2010,Padres bachilleres,0.109,0.194,0.697,21964,29.571,,
+20-22,2010,Padres con título superior,0.046,0.085,0.869,15784,21.25,,
+25-29,2010,Padres sin primaria,0.511,,,11250,16.384,0.361,0.128
+25-29,2010,Padres con primaria,0.249,,,26299,38.3,0.482,0.269
+25-29,2010,Padres bachilleres,0.068,,,17547,25.555,0.501,0.431
+25-29,2010,Padres con título superior,0.024,,,13569,19.761,0.348,0.627
+20-22,2022,Padres sin primaria,0.186,0.529,0.284,5796,5.578,,
+20-22,2022,Padres con primaria,0.092,0.506,0.401,30847,29.684,,
+20-22,2022,Padres bachilleres,0.038,0.281,0.681,41448,39.886,,
+20-22,2022,Padres con título superior,0.012,0.116,0.872,25826,24.853,,
+25-29,2022,Padres sin primaria,0.232,,,7691,7.134,0.565,0.202
+25-29,2022,Padres con primaria,0.098,,,33017,30.627,0.617,0.285
+25-29,2022,Padres bachilleres,0.029,,,40026,37.129,0.521,0.45
+25-29,2022,Padres con título superior,0.009,,,27068,25.109,0.308,0.684
